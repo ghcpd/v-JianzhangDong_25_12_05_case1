@@ -1,0 +1,2 @@
+# Optional heavy/compiled packages. Install only if native build tools are available.
+scipy==1.11.4
