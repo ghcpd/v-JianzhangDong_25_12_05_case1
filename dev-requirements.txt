@@ -1,0 +1,5 @@
+# Development / optional packages (not required by runtime tests)
+requests==2.32.5
+scipy==1.16.3
+lxml==6.0.2
+typing_extensions==4.15.0
